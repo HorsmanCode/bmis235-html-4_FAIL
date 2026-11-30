@@ -8,7 +8,28 @@
    Use the same font and colors you picked for your Excel menu images,
    so the menu and the pages look like one brand.
    ===================================================================== */
-
+/* BANNER */
+.blk-banner {
+    background-color: #FFFF00;   /* change to your brand color */
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 900px;
+}
+.blk-banner h2 { font-size: 40px; margin: 0 0 10px 0; }
+.blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
+.blk-button {
+    display: inline-block;
+    background-color: white;
+    color: #2b5d8c;              /* same brand color */
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+Cards
 body {
     font-family: Agency FB, "Agency FB", serif;
     background-color: #000000;
